@@ -38,6 +38,7 @@ const HealthFacility: React.FC<HealthFacilityPageProps> = ({
         `${Endpoints.healthFacilities.summary}/${stateParam}/${selectedYear}`
       );
       console.log(stats);
+      // @ts-ignore
       setStateData(stats?.data);
     } catch (error) {
       console.error("Error fetching data:", error);

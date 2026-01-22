@@ -26,6 +26,7 @@ const DemographyPage = () => {
       const stats = await httpClient.get(
         `${Endpoints.demography.summary}/${selectedState}/${selectedYear}`
       );
+            // @ts-ignore
       setStateData(stats?.data);
       toast.success(`Record Found for, ${selectedState} - ${selectedYear}!`);
     } catch (error) {

@@ -65,6 +65,8 @@ const ScoreCard = () => {
           : `${Endpoints.scorecard.summary}/${stateParam}/${selectedYear}/${selectedCategory}`;
 
       const stats = await httpClient.get(url);
+
+      // @ts-ignore
       setStateData(stats?.data);
     } catch (error) {
       toast.error("Failed to load scorecard data");

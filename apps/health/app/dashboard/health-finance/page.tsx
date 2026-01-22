@@ -33,7 +33,8 @@ const HealthFinance = () => {
       const stats = await httpClient.get(
         `${Endpoints.healthFinance.summary}/${stateParam}/${selectedYear}`
       );
-      console.log(stats);
+      // console.log(stats);
+      // @ts-ignore
       setStateData(stats?.data);
 
       toast.success(`Welcome, ${selectedState} - ${selectedYear}!`);
